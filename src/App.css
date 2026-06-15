@@ -1,0 +1,43 @@
+
+body {
+  margin: 0;
+  font-family: Georgia;
+  background-color: #f4f4f41c;
+}
+
+.app {
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  width: 400px;
+  height: 220px;
+  background-color: rgba(0, 153, 255, 0.753);
+  margin: 30px auto;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: pink;
+  color: black;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #357abd;
+}
